@@ -44,8 +44,9 @@ o.bind("SUPER + SHIFT + ALT + G", "Telegram", { webapp = "https://web.telegram.o
 
 --disable cliamp, is removed
 hl.unbind("SUPER + SHIFT + ALT + M")
--- Abrir o enfocar Spotify con SUPER + SHIFT + M.
-o.rebind("SUPER + SHIFT + M", "Spotify", { omarchy = "spotify" })
+--set youtube music
+hl.unbind("SUPER + SHIFT + M")
+o.bind("SUPER + SHIFT + M", "Youtube Music", { webapp = "https://music.youtube.com", focus = true })
 
 --set google translator
 o.bind("SUPER + SHIFT + ALT + T", "Translator", { webapp = "https://translate.google.com/", focus = true })
